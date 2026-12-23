@@ -1,16 +1,16 @@
-/* Natural palette: change the colors here */
+/* Bright palette: change the colors here */
 :root {
-    --sand: #F4EFE3;
-    --sand-deep: #E7DBC4;
-    --paper: #FFFCF5;
-    --forest: #2F4034;
-    --moss: #4C6B4A;
-    --moss-dark: #3A5439;
-    --sage: #C7D4BA;
-    --sky: #D3E4E8;
-    --stone: #55604F;
-    --clay: #97482A;
-    --shadow: 0 6px 20px rgba(47, 64, 52, 0.10);
+    --page: #F0F9FF;
+    --sun: #FFE08A;
+    --paper: #FFFFFF;
+    --text: #12355B;
+    --primary: #0B6BCB;
+    --primary-dark: #0A4FA0;
+    --turquoise: #8BE3D9;
+    --sky: #6CCBFF;
+    --muted: #3F5B78;
+    --accent: #C2255C;
+    --shadow: 0 6px 20px rgba(18, 53, 91, 0.12);
 }
 
 * {
@@ -21,8 +21,8 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    background: var(--sand);
-    color: var(--forest);
+    background: var(--page);
+    color: var(--text);
     padding: 30px;
     min-height: 100vh;
 }
@@ -40,7 +40,7 @@ header {
 }
 
 header h1 {
-    color: var(--moss-dark);
+    color: var(--primary-dark);
 }
 
 form {
@@ -52,23 +52,23 @@ input {
     flex: 1;
     min-width: 0;
     padding: 12px 18px;
-    border: 1px solid #8A9A80;
+    border: 1px solid #4F86B5;
     border-radius: 20px;
     background: var(--paper);
-    color: var(--forest);
+    color: var(--text);
     font-family: inherit;
     font-size: 16px;
 }
 
 input::placeholder {
-    color: var(--stone);
+    color: var(--muted);
 }
 
 button {
     padding: 12px 22px;
     border: none;
     border-radius: 20px;
-    background: var(--moss);
+    background: var(--primary);
     color: white;
     cursor: pointer;
     font-family: inherit;
@@ -77,7 +77,7 @@ button {
 }
 
 button:hover {
-    background: var(--moss-dark);
+    background: var(--primary-dark);
 }
 
 button:disabled {
@@ -87,7 +87,7 @@ button:disabled {
 
 input:focus-visible,
 button:focus-visible {
-    outline: 3px solid var(--clay);
+    outline: 3px solid var(--accent);
     outline-offset: 2px;
 }
 
@@ -101,18 +101,18 @@ main {
 #status {
     min-height: 24px;
     margin-bottom: 12px;
-    color: var(--stone);
+    color: var(--muted);
 }
 
 #status.error {
-    color: var(--clay);
+    color: var(--accent);
     font-weight: 500;
 }
 
 /* Main Weather Card */
 
 .weather-card {
-    background: linear-gradient(135deg, var(--sky), var(--sage));
+    background: linear-gradient(135deg, var(--sky), var(--sun));
     border-radius: 25px;
     padding: 35px;
     margin-bottom: 30px;
@@ -125,7 +125,7 @@ main {
 
 .weather-card p {
     margin-top: 10px;
-    color: #43503F;
+    color: var(--text);
 }
 
 .temperature {
@@ -165,19 +165,19 @@ main > h2 {
 .card h3 {
     font-size: 14px;
     font-weight: 500;
-    color: var(--stone);
+    color: var(--muted);
 }
 
 .card p {
     font-size: 25px;
-    color: var(--moss);
+    color: var(--primary);
     margin-top: 12px;
 }
 
 /* Hourly Forecast */
 
 .forecast {
-    background: var(--sage);
+    background: var(--turquoise);
     padding: 30px;
     border-radius: 25px;
     margin: 30px 0;
@@ -216,7 +216,7 @@ main > h2 {
 
 .hour b,
 .day b {
-    color: var(--clay);
+    color: var(--accent);
     font-weight: 600;
 }
 
@@ -227,7 +227,7 @@ main > h2 {
 /* Weekly Forecast */
 
 .weekly-forecast {
-    background: var(--sand-deep);
+    background: var(--sun);
     padding: 30px;
     border-radius: 25px;
 }
@@ -251,11 +251,11 @@ footer {
     margin-top: 25px;
     text-align: center;
     font-size: 13px;
-    color: var(--stone);
+    color: var(--muted);
 }
 
 footer a {
-    color: var(--moss-dark);
+    color: var(--primary-dark);
 }
 
 /* Responsive */
