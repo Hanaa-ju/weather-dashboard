@@ -1,16 +1,16 @@
-/* Midnight Weather palette: change the colors here */
+/* Ocean Breeze palette: change the colors here */
 :root {
-    color-scheme: dark;
-    --page: #101D35;
-    --panel: #1E3152;
-    --paper: #344C72;
-    --text: #D8E4F5;
-    --primary: #8298BB;
-    --primary-hover: #D8E4F5;
-    --muted: #B9C8E0;
-    --accent: #D8E4F5;
-    --error: #FFB3A7;
-    --shadow: 0 6px 20px rgba(0, 0, 0, 0.30);
+    color-scheme: light;
+    --page: #EAF7F7;
+    --panel: #B9DFDF;
+    --paper: #FFFFFF;
+    --text: #174A5B;
+    --primary: #277C83;
+    --primary-hover: #174A5B;
+    --muted: #2B6470;
+    --accent: #277C83;
+    --error: #B3261E;
+    --shadow: 0 6px 20px rgba(23, 74, 91, 0.15);
 }
 
 * {
@@ -315,4 +315,9 @@ footer a {
     * {
         transition: none !important;
     }
+}
+
+/* Ocean Breeze card accent */
+.card {
+    border-top: 4px solid #64B6AC;
 }
