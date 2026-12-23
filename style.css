@@ -1,16 +1,16 @@
-/* Ocean Breeze palette: change the colors here */
+/* Midnight Weather palette: change the colors here */
 :root {
-    --page: #EFFAFB;
-    --sand: #F6E7C8;
-    --paper: #FFFFFF;
-    --text: #0B3C49;
-    --primary: #0E7C8B;
-    --primary-dark: #095A68;
-    --seafoam: #A5E6D5;
-    --aqua: #5CC9E4;
-    --muted: #3E6470;
-    --accent: #C23F2A;
-    --shadow: 0 6px 20px rgba(11, 60, 73, 0.12);
+    color-scheme: dark;
+    --page: #101D35;
+    --panel: #1E3152;
+    --paper: #344C72;
+    --text: #D8E4F5;
+    --primary: #8298BB;
+    --primary-hover: #D8E4F5;
+    --muted: #B9C8E0;
+    --accent: #D8E4F5;
+    --error: #FFB3A7;
+    --shadow: 0 6px 20px rgba(0, 0, 0, 0.30);
 }
 
 * {
@@ -40,7 +40,7 @@ header {
 }
 
 header h1 {
-    color: var(--primary-dark);
+    color: var(--primary-hover);
 }
 
 form {
@@ -52,7 +52,7 @@ input {
     flex: 1;
     min-width: 0;
     padding: 12px 18px;
-    border: 1px solid #4A8F9C;
+    border: 1px solid var(--primary);
     border-radius: 20px;
     background: var(--paper);
     color: var(--text);
@@ -69,7 +69,7 @@ button {
     border: none;
     border-radius: 20px;
     background: var(--primary);
-    color: white;
+    color: var(--page);
     cursor: pointer;
     font-family: inherit;
     font-size: 16px;
@@ -77,7 +77,7 @@ button {
 }
 
 button:hover {
-    background: var(--primary-dark);
+    background: var(--primary-hover);
 }
 
 button:disabled {
@@ -105,14 +105,14 @@ main {
 }
 
 #status.error {
-    color: var(--accent);
+    color: var(--error);
     font-weight: 500;
 }
 
 /* Main Weather Card */
 
 .weather-card {
-    background: linear-gradient(135deg, var(--aqua), var(--seafoam));
+    background: linear-gradient(135deg, var(--panel), var(--paper));
     border-radius: 25px;
     padding: 35px;
     margin-bottom: 30px;
@@ -170,14 +170,14 @@ main > h2 {
 
 .card p {
     font-size: 25px;
-    color: var(--primary);
+    color: var(--text);
     margin-top: 12px;
 }
 
 /* Hourly Forecast */
 
 .forecast {
-    background: var(--seafoam);
+    background: var(--panel);
     padding: 30px;
     border-radius: 25px;
     margin: 30px 0;
@@ -227,7 +227,7 @@ main > h2 {
 /* Weekly Forecast */
 
 .weekly-forecast {
-    background: var(--sand);
+    background: var(--panel);
     padding: 30px;
     border-radius: 25px;
 }
@@ -255,7 +255,7 @@ footer {
 }
 
 footer a {
-    color: var(--primary-dark);
+    color: var(--primary-hover);
 }
 
 /* Responsive */
