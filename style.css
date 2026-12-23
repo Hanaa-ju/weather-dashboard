@@ -1,16 +1,16 @@
-/* Bright palette: change the colors here */
+/* Ocean Breeze palette: change the colors here */
 :root {
-    --page: #F0F9FF;
-    --sun: #FFE08A;
+    --page: #EFFAFB;
+    --sand: #F6E7C8;
     --paper: #FFFFFF;
-    --text: #12355B;
-    --primary: #0B6BCB;
-    --primary-dark: #0A4FA0;
-    --turquoise: #8BE3D9;
-    --sky: #6CCBFF;
-    --muted: #3F5B78;
-    --accent: #C2255C;
-    --shadow: 0 6px 20px rgba(18, 53, 91, 0.12);
+    --text: #0B3C49;
+    --primary: #0E7C8B;
+    --primary-dark: #095A68;
+    --seafoam: #A5E6D5;
+    --aqua: #5CC9E4;
+    --muted: #3E6470;
+    --accent: #C23F2A;
+    --shadow: 0 6px 20px rgba(11, 60, 73, 0.12);
 }
 
 * {
@@ -52,7 +52,7 @@ input {
     flex: 1;
     min-width: 0;
     padding: 12px 18px;
-    border: 1px solid #4F86B5;
+    border: 1px solid #4A8F9C;
     border-radius: 20px;
     background: var(--paper);
     color: var(--text);
@@ -112,7 +112,7 @@ main {
 /* Main Weather Card */
 
 .weather-card {
-    background: linear-gradient(135deg, var(--sky), var(--sun));
+    background: linear-gradient(135deg, var(--aqua), var(--seafoam));
     border-radius: 25px;
     padding: 35px;
     margin-bottom: 30px;
@@ -177,7 +177,7 @@ main > h2 {
 /* Hourly Forecast */
 
 .forecast {
-    background: var(--turquoise);
+    background: var(--seafoam);
     padding: 30px;
     border-radius: 25px;
     margin: 30px 0;
@@ -227,7 +227,7 @@ main > h2 {
 /* Weekly Forecast */
 
 .weekly-forecast {
-    background: var(--sun);
+    background: var(--sand);
     padding: 30px;
     border-radius: 25px;
 }
@@ -243,7 +243,7 @@ main > h2 {
 }
 
 .day:hover {
-    background: var(--sky);
+    background: var(--page);
     transform: translateY(-5px);
 }
 
