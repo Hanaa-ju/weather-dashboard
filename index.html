@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Weather Dashboard</h1>
+
+        <form id="searchForm">
+            <input type="text" id="cityInput" placeholder="Enter city" aria-label="City name" autocomplete="off">
+            <button type="submit" id="searchButton">Search</button>
+        </form>
+    </header>
+
+    <main>
+
+        <!-- Loading and error messages -->
+        <p id="status" role="status"></p>
+
+        <!-- Main Weather Card -->
+        <section class="weather-card">
+            <h2 id="city">--</h2>
+            <p>Today's Weather</p>
+
+            <div class="temperature">
+                <span id="temp">--°</span>
+                <span id="icon"></span>
+            </div>
+
+            <p id="description">--</p>
+        </section>
+
+        <!-- Today's Highlights -->
+        <h2>Today's Highlights</h2>
+
+        <section class="highlights">
+            <div class="card">
+                <h3>Wind Speed</h3>
+                <p id="wind">--</p>
+            </div>
+
+            <div class="card">
+                <h3>Humidity</h3>
+                <p id="humidity">--</p>
+            </div>
+
+            <div class="card">
+                <h3>Visibility</h3>
+                <p id="visibility">--</p>
+            </div>
+
+            <div class="card">
+                <h3>Chance of Rain</h3>
+                <p id="precipitation">--</p>
+            </div>
+        </section>
+
+        <!-- Hourly Forecast (filled by script.js) -->
+        <section class="forecast">
+            <h2>Hourly Forecast</h2>
+            <div class="hours" id="hours"></div>
+        </section>
+
+        <!-- Weekly Forecast (filled by script.js) -->
+        <section class="weekly-forecast">
+            <h2>7-Day Forecast</h2>
+            <div class="week-days" id="weekDays"></div>
+        </section>
+
+        <footer>Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a></footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
